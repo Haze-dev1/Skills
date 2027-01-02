@@ -11,6 +11,7 @@ The agent skills I use every day. One folder per skill.
 | [`opus-prompt`](skills/opus-prompt/SKILL.md) | `/opus-prompt` | Writes a good prompt for Claude Opus 5.5. |
 | [`dris`](skills/dris/SKILL.md) | `/dris` | Writes or edits content so it's clear, simple and direct. |
 | [`incident-report`](skills/incident-report/SKILL.md) | `/incident-report` | Turns a plain account of a bug or outage into a report a developer can act on. |
+| [`groundwork`](skills/groundwork/SKILL.md) | `/groundwork` | Grills you through a decision tree to set up, retrofit, or refresh a lean repo documentation system (`AGENTS.md`, `CLAUDE.md`, `CHANGELOG.md`, `docs/`). |
 
 `neon-orchestrator` uses `deepseek-prompt`, so install both.
 
