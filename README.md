@@ -27,7 +27,3 @@ cp -R haze-stack/skills/* ~/.gemini/config/skills/   # Antigravity
 
 `neon-orchestrator` works best in [T3 Code](https://github.com/pingdotgg/t3code), with Antigravity and OpenCode connected and an OpenCode Go plan. Without T3 Code it runs its workers through the `opencode` CLI.
 
-## Other branches
-
-- `dev-stack`: 31 picked skills from other people, grouped by stage.
-- `old-main`: the original merged collection.
